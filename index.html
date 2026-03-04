@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>P. Pavan | Data Analyst Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  scroll-behavior:smooth;
+}
+
+body{
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:white;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  backdrop-filter:blur(10px);
+  display:flex;
+  justify-content:center;
+  padding:15px;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 20px;
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#00f5ff;
+}
+
+section{
+  padding:100px 10%;
+  min-height:100vh;
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.hero-text{
+  max-width:600px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.hero h3{
+  color:#00f5ff;
+  margin-bottom:15px;
+}
+
+.hero p{
+  margin-bottom:25px;
+  line-height:1.6;
+}
+
+.btn{
+  display:inline-block;
+  padding:12px 25px;
+  background:linear-gradient(45deg,#00f5ff,#008cff);
+  border-radius:30px;
+  color:white;
+  text-decoration:none;
+  margin-right:15px;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.1);
+}
+
+.profile-img{
+  width:280px;
+  height:280px;
+  border-radius:50%;
+  overflow:hidden;
+  border:5px solid rgba(255,255,255,0.3);
+}
+
+.profile-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  margin-top:40px;
+}
+
+.card{
+  background:rgba(255,255,255,0.1);
+  padding:25px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+h2{
+  text-align:center;
+  margin-bottom:30px;
+  font-size:35px;
+}
+
+.contact-info{
+  text-align:center;
+  line-height:2;
+  margin-bottom:30px;
+}
+
+input,textarea{
+  width:100%;
+  padding:10px;
+  margin:10px 0;
+  border-radius:8px;
+  border:none;
+}
+
+button{
+  padding:12px 25px;
+  background:linear-gradient(45deg,#00f5ff,#008cff);
+  border:none;
+  border-radius:25px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:rgba(0,0,0,0.8);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="hero-text">
+<h1>Hi, I'm P. Pavan</h1>
+<h3>Aspiring Data Analyst | Power BI Developer</h3>
+<p>
+Motivated fresher with hands-on experience in Power BI dashboard development.
+Currently pursuing B.Tech (2023–2027). Passionate about data analytics,
+visualization, and generating business insights.
+</p>
+<a href="#projects" class="btn">View Projects</a>
+<a href="#contact" class="btn">Contact Me</a>
+</div>
+
+<div class="profile-img">
+<img src="https://i.postimg.cc/XNc4q5Pr/Picture-Unlock-ziyue-530161-user0-pictureunlock.jpg" alt="P. Pavan">
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Me</h2>
+<div class="card">
+<p>
+I am a 3rd-year B.Tech student from Annamacharya Institute of Technology and Sciences.
+I focus on building strong analytical skills and creating interactive dashboards.
+My goal is to grow as a Data Analyst and work on impactful real-world data projects.
+</p>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<h2>Education</h2>
+<div class="card">
+<h3>B.Tech (2023–2027)</h3>
+<p>Annamacharya Institute of Technology and Sciences</p>
+<p>Currently Pursuing</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<h2>Skills</h2>
+<div class="cards">
+<div class="card">Power BI</div>
+<div class="card">SQL</div>
+<div class="card">Microsoft Excel</div>
+<div class="card">Python (Pandas, Matplotlib)</div>
+<div class="card">Java</div>
+<div class="card">Data Cleaning</div>
+<div class="card">Dashboard Creation</div>
+<div class="card">Data Visualization</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>Projects</h2>
+
+<!-- Project 1 -->
+<div class="card">
+<h3>Awesome Chocolate – Power BI Dashboard</h3>
+<p>
+Analyzed the Awesome Chocolate dataset and created an interactive Power BI dashboard 
+to visualize sales performance, product insights, and trends.
+</p>
+<p><strong>Tools Used:</strong> Power BI, Excel</p>
+</div>
+
+<!-- Project 2 -->
+<div class="card">
+<h3>YouTube Trending Videos Analysis (2026)</h3>
+<p>
+Performed Exploratory Data Analysis on the Kaggle YouTube Trending Videos 2026 dataset.
+Analyzed views, likes, comments, categories, and engagement trends.
+Created visualizations and insights to understand trending patterns.
+</p>
+
+<p><strong>Dataset Source:</strong>
+<a href="https://www.kaggle.com/datasets/bsthere/youtube-trending-videos-stats-2026" target="_blank" style="color:#00f5ff;">
+Kaggle - YouTube Trending Videos 2026
+</a>
+</p>
+
+<p><strong>Tools Used:</strong> Python (Pandas, Matplotlib), SQL, Power BI</p>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Me</h2>
+
+<div class="contact-info">
+<p>Email: pavanpatnam2310@gmail.com</p>
+<p>Phone: 9666861050</p>
+<p>Location: Tirupati</p>
+<p>GitHub: paawaaannnn</p>
+</div>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="5" placeholder="Your Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 P. Pavan | Data Analyst Portfolio</p>
+</footer>
+
+</body>
+</html>
